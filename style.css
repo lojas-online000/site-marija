@@ -63,6 +63,8 @@ main{
 }
 
 .brand{
+  padding-top: 40px;
+  position: relative;
   display:flex;
   align-items:center;
   justify-content:center;
@@ -70,6 +72,7 @@ main{
 }
 
 .brand img{
+  position: absolute;
   width:120px;
   height:62px;
   object-fit:contain;
@@ -566,6 +569,20 @@ main{
 
 }
 
+@media (max-width:760px){
+    .brand{
+      padding-top: 0px;
+      
+      
+    }
+
+    .brand img{
+      padding: 5px;
+    }
+      
+}
+
+
 @media(max-width:560px){
  .container{
   width:calc(100% - 28px);
@@ -573,6 +590,10 @@ main{
 
  .header-inner{
  min-height:70px;
+}
+
+.brand{
+  padding: 0px;
 }
 
 .brand img{
