@@ -425,8 +425,28 @@ main{
   border-color:#176b37;
 }
 
+.btn.whatsapp img{
+  width: 20px;
+  height: 20px;
+}
+
 .btn.instagram{
   background:var(--vinho);
+}
+
+.btn.instagram img{
+  width: 20px;
+  height: 20px;
+}
+
+.btn.endereco{
+  background-color: var(--dourado);
+  border: none;
+}
+
+.btn.endereco img{
+  width: 20px;
+  height: 20px;
 }
 
 .site-footer{
