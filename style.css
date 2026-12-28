@@ -434,20 +434,20 @@ main{
   background:var(--vinho);
 }
 
-.btn.instagram img{
+/* .btn.instagram img{
   width: 20px;
   height: 20px;
-}
+} */
 
 .btn.endereco{
   background-color: var(--dourado);
   border: none;
 }
 
-.btn.endereco img{
+/* .btn.endereco img{
   width: 20px;
   height: 20px;
-}
+} */
 
 .site-footer{
   background:var(--vinho);
@@ -725,6 +725,11 @@ main{
  .category-tile h2{
   font-size:17px;
   padding:9px;
+}
+
+.btn.whatsapp img{
+  width: 12px;
+  height: 12px;
 }
 
 }
