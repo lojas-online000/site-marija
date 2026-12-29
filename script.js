@@ -14,7 +14,7 @@ function carregarMensagem() {
 
     document.querySelectorAll("[data-mensagem-whatsapp]").forEach((link) => {
 
-        const mensagem = link.dataset.mensagem
+        const mensagem = (link.dataset.mensagem || "")
             .split("\n")
             .map(linha => linha.trim())
             .join("\n");
