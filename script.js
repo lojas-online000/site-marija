@@ -8,15 +8,16 @@ function carregarContato() {
   });
 }
 
-/* 2) Carregamento da mensagem: personalize data-mensagem no body.
-   Os links com data-mensagem-whatsapp recebem a mensagem automaticamente. */
 /* 2) Carregamento da mensagem + link clicável da imagem */
 function carregarMensagem() {
     const telefone = document.body.dataset.phone;
 
     document.querySelectorAll("[data-mensagem-whatsapp]").forEach((link) => {
 
-        const mensagem = link.dataset.mensagem;
+        const mensagem = link.dataset.mensagem
+            .split("\n")
+            .map(linha => linha.trim())
+            .join("\n");
 
         // Localiza o produto
         const produto = link.closest(".product-card");
@@ -31,7 +32,7 @@ function carregarMensagem() {
 
         // Monta a mensagem com o link separado
         const mensagemCompleta = linkImagem
-            ? `${mensagem}\n\nVizualizar imagem do produto:\n${linkImagem}`
+            ? `${mensagem}\n\nVizualizar produto:\n${linkImagem}`
             : mensagem;
 
         // Gera o link do WhatsApp
