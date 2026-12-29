@@ -79,7 +79,12 @@ main{
   margin-right: 40px;
 }
 
-
+#zap-header img{
+  position: absolute;
+  width: 30px;
+  top: 30px;
+  
+}
 
 .brand-fallback small{
   font-size:10px;
@@ -620,6 +625,14 @@ main{
   width:80px;
   height:62px;
   object-fit:contain;
+}
+
+#zap-header a img{
+  position: absolute;
+  right: 35px;
+  top: 24px;
+  width: 23px;
+  
 }
 
  .hero{
